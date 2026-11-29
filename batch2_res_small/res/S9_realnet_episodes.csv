@@ -1,0 +1,201 @@
+kind,n,alarmed,detector,data,seed
+1,1695,69,D0 residual threshold,pems-bay,42
+2,855,92,D0 residual threshold,pems-bay,42
+3,828,144,D0 residual threshold,pems-bay,42
+4,847,34,D0 residual threshold,pems-bay,42
+1,1695,26,A2 reported latency,pems-bay,42
+2,855,155,A2 reported latency,pems-bay,42
+3,828,173,A2 reported latency,pems-bay,42
+4,847,188,A2 reported latency,pems-bay,42
+1,1695,92,A6 full without reported latency,pems-bay,42
+2,855,138,A6 full without reported latency,pems-bay,42
+3,828,163,A6 full without reported latency,pems-bay,42
+4,847,658,A6 full without reported latency,pems-bay,42
+1,1695,44,A7 full (D3),pems-bay,42
+2,855,158,A7 full (D3),pems-bay,42
+3,828,153,A7 full (D3),pems-bay,42
+4,847,656,A7 full (D3),pems-bay,42
+1,1695,150,"A8 data only (no metadata, no hold)",pems-bay,42
+2,855,91,"A8 data only (no metadata, no hold)",pems-bay,42
+3,828,142,"A8 data only (no metadata, no hold)",pems-bay,42
+4,847,630,"A8 data only (no metadata, no hold)",pems-bay,42
+1,1635,87,D0 residual threshold,pems-bay,43
+2,868,85,D0 residual threshold,pems-bay,43
+3,865,181,D0 residual threshold,pems-bay,43
+4,826,40,D0 residual threshold,pems-bay,43
+1,1635,26,A2 reported latency,pems-bay,43
+2,868,154,A2 reported latency,pems-bay,43
+3,865,157,A2 reported latency,pems-bay,43
+4,826,176,A2 reported latency,pems-bay,43
+1,1635,109,A6 full without reported latency,pems-bay,43
+2,868,150,A6 full without reported latency,pems-bay,43
+3,865,242,A6 full without reported latency,pems-bay,43
+4,826,627,A6 full without reported latency,pems-bay,43
+1,1635,60,A7 full (D3),pems-bay,43
+2,868,155,A7 full (D3),pems-bay,43
+3,865,230,A7 full (D3),pems-bay,43
+4,826,630,A7 full (D3),pems-bay,43
+1,1635,156,"A8 data only (no metadata, no hold)",pems-bay,43
+2,868,95,"A8 data only (no metadata, no hold)",pems-bay,43
+3,865,197,"A8 data only (no metadata, no hold)",pems-bay,43
+4,826,580,"A8 data only (no metadata, no hold)",pems-bay,43
+1,1682,92,D0 residual threshold,pems-bay,44
+2,870,70,D0 residual threshold,pems-bay,44
+3,840,171,D0 residual threshold,pems-bay,44
+4,825,45,D0 residual threshold,pems-bay,44
+1,1682,68,A2 reported latency,pems-bay,44
+2,870,195,A2 reported latency,pems-bay,44
+3,840,172,A2 reported latency,pems-bay,44
+4,825,176,A2 reported latency,pems-bay,44
+1,1682,123,A6 full without reported latency,pems-bay,44
+2,870,146,A6 full without reported latency,pems-bay,44
+3,840,238,A6 full without reported latency,pems-bay,44
+4,825,670,A6 full without reported latency,pems-bay,44
+1,1682,64,A7 full (D3),pems-bay,44
+2,870,168,A7 full (D3),pems-bay,44
+3,840,227,A7 full (D3),pems-bay,44
+4,825,673,A7 full (D3),pems-bay,44
+1,1682,177,"A8 data only (no metadata, no hold)",pems-bay,44
+2,870,96,"A8 data only (no metadata, no hold)",pems-bay,44
+3,840,178,"A8 data only (no metadata, no hold)",pems-bay,44
+4,825,625,"A8 data only (no metadata, no hold)",pems-bay,44
+1,1664,87,D0 residual threshold,pems-bay,45
+2,904,72,D0 residual threshold,pems-bay,45
+3,837,174,D0 residual threshold,pems-bay,45
+4,812,46,D0 residual threshold,pems-bay,45
+1,1664,40,A2 reported latency,pems-bay,45
+2,904,212,A2 reported latency,pems-bay,45
+3,837,172,A2 reported latency,pems-bay,45
+4,812,174,A2 reported latency,pems-bay,45
+1,1664,95,A6 full without reported latency,pems-bay,45
+2,904,157,A6 full without reported latency,pems-bay,45
+3,837,223,A6 full without reported latency,pems-bay,45
+4,812,607,A6 full without reported latency,pems-bay,45
+1,1664,46,A7 full (D3),pems-bay,45
+2,904,186,A7 full (D3),pems-bay,45
+3,837,209,A7 full (D3),pems-bay,45
+4,812,614,A7 full (D3),pems-bay,45
+1,1664,158,"A8 data only (no metadata, no hold)",pems-bay,45
+2,904,102,"A8 data only (no metadata, no hold)",pems-bay,45
+3,837,187,"A8 data only (no metadata, no hold)",pems-bay,45
+4,812,575,"A8 data only (no metadata, no hold)",pems-bay,45
+1,1722,77,D0 residual threshold,pems-bay,46
+2,839,80,D0 residual threshold,pems-bay,46
+3,822,146,D0 residual threshold,pems-bay,46
+4,824,25,D0 residual threshold,pems-bay,46
+1,1722,12,A2 reported latency,pems-bay,46
+2,839,140,A2 reported latency,pems-bay,46
+3,822,151,A2 reported latency,pems-bay,46
+4,824,119,A2 reported latency,pems-bay,46
+1,1722,82,A6 full without reported latency,pems-bay,46
+2,839,83,A6 full without reported latency,pems-bay,46
+3,822,167,A6 full without reported latency,pems-bay,46
+4,824,614,A6 full without reported latency,pems-bay,46
+1,1722,42,A7 full (D3),pems-bay,46
+2,839,111,A7 full (D3),pems-bay,46
+3,822,178,A7 full (D3),pems-bay,46
+4,824,604,A7 full (D3),pems-bay,46
+1,1722,129,"A8 data only (no metadata, no hold)",pems-bay,46
+2,839,73,"A8 data only (no metadata, no hold)",pems-bay,46
+3,822,151,"A8 data only (no metadata, no hold)",pems-bay,46
+4,824,599,"A8 data only (no metadata, no hold)",pems-bay,46
+1,1096,44,D0 residual threshold,metr-la,42
+2,537,54,D0 residual threshold,metr-la,42
+3,536,129,D0 residual threshold,metr-la,42
+4,572,34,D0 residual threshold,metr-la,42
+1,1096,11,A2 reported latency,metr-la,42
+2,537,105,A2 reported latency,metr-la,42
+3,536,102,A2 reported latency,metr-la,42
+4,572,137,A2 reported latency,metr-la,42
+1,1096,78,A6 full without reported latency,metr-la,42
+2,537,85,A6 full without reported latency,metr-la,42
+3,536,136,A6 full without reported latency,metr-la,42
+4,572,333,A6 full without reported latency,metr-la,42
+1,1096,60,A7 full (D3),metr-la,42
+2,537,133,A7 full (D3),metr-la,42
+3,536,155,A7 full (D3),metr-la,42
+4,572,366,A7 full (D3),metr-la,42
+1,1096,82,"A8 data only (no metadata, no hold)",metr-la,42
+2,537,48,"A8 data only (no metadata, no hold)",metr-la,42
+3,536,92,"A8 data only (no metadata, no hold)",metr-la,42
+4,572,269,"A8 data only (no metadata, no hold)",metr-la,42
+1,1081,57,D0 residual threshold,metr-la,43
+2,570,51,D0 residual threshold,metr-la,43
+3,580,140,D0 residual threshold,metr-la,43
+4,549,32,D0 residual threshold,metr-la,43
+1,1081,13,A2 reported latency,metr-la,43
+2,570,97,A2 reported latency,metr-la,43
+3,580,123,A2 reported latency,metr-la,43
+4,549,95,A2 reported latency,metr-la,43
+1,1081,115,A6 full without reported latency,metr-la,43
+2,570,144,A6 full without reported latency,metr-la,43
+3,580,215,A6 full without reported latency,metr-la,43
+4,549,391,A6 full without reported latency,metr-la,43
+1,1081,75,A7 full (D3),metr-la,43
+2,570,166,A7 full (D3),metr-la,43
+3,580,208,A7 full (D3),metr-la,43
+4,549,378,A7 full (D3),metr-la,43
+1,1081,99,"A8 data only (no metadata, no hold)",metr-la,43
+2,570,68,"A8 data only (no metadata, no hold)",metr-la,43
+3,580,91,"A8 data only (no metadata, no hold)",metr-la,43
+4,549,294,"A8 data only (no metadata, no hold)",metr-la,43
+1,1119,74,D0 residual threshold,metr-la,44
+2,555,64,D0 residual threshold,metr-la,44
+3,545,136,D0 residual threshold,metr-la,44
+4,574,41,D0 residual threshold,metr-la,44
+1,1119,159,A2 reported latency,metr-la,44
+2,555,92,A2 reported latency,metr-la,44
+3,545,106,A2 reported latency,metr-la,44
+4,574,120,A2 reported latency,metr-la,44
+1,1119,32,A6 full without reported latency,metr-la,44
+2,555,33,A6 full without reported latency,metr-la,44
+3,545,67,A6 full without reported latency,metr-la,44
+4,574,282,A6 full without reported latency,metr-la,44
+1,1119,15,A7 full (D3),metr-la,44
+2,555,32,A7 full (D3),metr-la,44
+3,545,44,A7 full (D3),metr-la,44
+4,574,224,A7 full (D3),metr-la,44
+1,1119,45,"A8 data only (no metadata, no hold)",metr-la,44
+2,555,26,"A8 data only (no metadata, no hold)",metr-la,44
+3,545,20,"A8 data only (no metadata, no hold)",metr-la,44
+4,574,209,"A8 data only (no metadata, no hold)",metr-la,44
+1,1077,53,D0 residual threshold,metr-la,45
+2,579,52,D0 residual threshold,metr-la,45
+3,566,135,D0 residual threshold,metr-la,45
+4,548,38,D0 residual threshold,metr-la,45
+1,1077,4,A2 reported latency,metr-la,45
+2,579,97,A2 reported latency,metr-la,45
+3,566,97,A2 reported latency,metr-la,45
+4,548,90,A2 reported latency,metr-la,45
+1,1077,15,A6 full without reported latency,metr-la,45
+2,579,9,A6 full without reported latency,metr-la,45
+3,566,88,A6 full without reported latency,metr-la,45
+4,548,197,A6 full without reported latency,metr-la,45
+1,1077,6,A7 full (D3),metr-la,45
+2,579,34,A7 full (D3),metr-la,45
+3,566,107,A7 full (D3),metr-la,45
+4,548,193,A7 full (D3),metr-la,45
+1,1077,60,"A8 data only (no metadata, no hold)",metr-la,45
+2,579,45,"A8 data only (no metadata, no hold)",metr-la,45
+3,566,143,"A8 data only (no metadata, no hold)",metr-la,45
+4,548,255,"A8 data only (no metadata, no hold)",metr-la,45
+1,1150,71,D0 residual threshold,metr-la,46
+2,517,29,D0 residual threshold,metr-la,46
+3,556,110,D0 residual threshold,metr-la,46
+4,551,15,D0 residual threshold,metr-la,46
+1,1150,1,A2 reported latency,metr-la,46
+2,517,89,A2 reported latency,metr-la,46
+3,556,99,A2 reported latency,metr-la,46
+4,551,95,A2 reported latency,metr-la,46
+1,1150,89,A6 full without reported latency,metr-la,46
+2,517,83,A6 full without reported latency,metr-la,46
+3,556,170,A6 full without reported latency,metr-la,46
+4,551,378,A6 full without reported latency,metr-la,46
+1,1150,36,A7 full (D3),metr-la,46
+2,517,109,A7 full (D3),metr-la,46
+3,556,180,A7 full (D3),metr-la,46
+4,551,371,A7 full (D3),metr-la,46
+1,1150,112,"A8 data only (no metadata, no hold)",metr-la,46
+2,517,43,"A8 data only (no metadata, no hold)",metr-la,46
+3,556,121,"A8 data only (no metadata, no hold)",metr-la,46
+4,551,306,"A8 data only (no metadata, no hold)",metr-la,46

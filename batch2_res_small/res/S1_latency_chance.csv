@@ -1,0 +1,19 @@
+data,seed,detector,chance_detect_8h,n
+pems-bay,42,D0 residual threshold,0.043333333333333335,3000
+pems-bay,42,A1 value residuals,0.07366666666666667,3000
+pems-bay,42,A7 full (D3),0.08633333333333333,3000
+pems-bay,43,D0 residual threshold,0.042666666666666665,3000
+pems-bay,43,A1 value residuals,0.09133333333333334,3000
+pems-bay,43,A7 full (D3),0.09233333333333334,3000
+pems-bay,44,D0 residual threshold,0.05433333333333333,3000
+pems-bay,44,A1 value residuals,0.074,3000
+pems-bay,44,A7 full (D3),0.09933333333333333,3000
+metr-la,42,D0 residual threshold,0.061,3000
+metr-la,42,A1 value residuals,0.12366666666666666,3000
+metr-la,42,A7 full (D3),0.089,3000
+metr-la,43,D0 residual threshold,0.052,3000
+metr-la,43,A1 value residuals,0.08333333333333333,3000
+metr-la,43,A7 full (D3),0.10033333333333333,3000
+metr-la,44,D0 residual threshold,0.043333333333333335,3000
+metr-la,44,A1 value residuals,0.12166666666666667,3000
+metr-la,44,A7 full (D3),0.08233333333333333,3000
