@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering
+\caption{Feature ablation (mean over five seeds, 1\% target). S1: main scenario. S3: half of the test attacks during honest congestion (unseen in calibration); recall in congestion is over attack windows that coincide with congestion. S3b: congestion-time attacks also in calibration. Values are PEMS-BAY/METR-LA.}\label{tab:ablation}
+\footnotesize\setlength{\tabcolsep}{2.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{3}{c}{S1} & \multicolumn{3}{c}{S3} & \multicolumn{2}{c}{S3b} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-9}
+Feature set & FAR benign & Recall FDI & AUC & AUC & FDI recall in congestion & Delay recall in congestion & FAR benign & AUC \\
+\midrule
+A1 value residuals & .009/.012 & .04/.02 & .66/.64 & .66/.64 & .04/.02 & .01/.01 & .010/.010 & .66/.64 \\
+A2 reported latency & 0/0 & .01/.01 & .63/.63 & .42/.42 & 0/0 & 0/0 & .063/.067 & .62/.62 \\
+A3 data-level lag & .012/.023 & .01/.02 & .54/.55 & .56/.56 & .02/.03 & .04/.05 & .015/.018 & .57/.57 \\
+A4 value + rep.\ latency & 0/0 & .05/.04 & .75/.73 & .48/.47 & 0/0 & 0/0 & .034/.038 & .70/.68 \\
+A5 value + lag gap & .006/.011 & .06/.04 & .70/.67 & .63/.61 & .04/.02 & .01/.02 & .011/.013 & .67/.65 \\
+A6 all but rep.\ latency & .004/.005 & .33/.14 & .78/.72 & .65/.59 & .15/.05 & .01/.01 & .017/.021 & .72/.70 \\
+A7 all features (D3) & 0/0 & .33/.18 & .81/.77 & .52/.49 & 0/0 & 0/0 & .029/.032 & .76/.73 \\
+A8 data only & .010/.012 & .27/.09 & .70/.67 & .70/.67 & .27/.08 & .01/.01 & .011/.013 & .70/.68 \\
+A9 data only + hold & .007/.014 & .33/.19 & .75/.70 & .70/.62 & .20/.10 & .01/.02 & .013/.020 & .71/.68 \\
+XC cross-corr.\ + rep.\ latency & 0/0 & .07/.05 & .76/.75 & .49/.48 & 0/0 & 0/0 & .040/.043 & .73/.72 \\
+D0 residual threshold & .011/.013 & .01/.01 & .63/.62 & .63/.63 & .02/.02 & .03/.03 & .008/.007 & .63/.63 \\
+\bottomrule
+\end{tabular}}
+\end{table}

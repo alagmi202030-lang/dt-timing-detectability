@@ -1,0 +1,37 @@
+\begin{table}[!htbp]
+\centering
+\caption{Window- and episode-level false alarms on benign lag (1\% target, five seeds pooled) with 95\% confidence intervals from a block bootstrap that resamples whole sensor streams (seed $\times$ sensor; 2\,000 replicates), and the share of attack episodes with at least one alarm. An episode counts as alarmed if any window ending inside it, or up to one window after it, raised an alarm.}\label{tab:episodes}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llccccccc}
+\toprule
+ & & \multicolumn{2}{c}{Benign-lag windows} & \multicolumn{2}{c}{Benign-lag episodes} & \multicolumn{3}{c}{Attack episodes alarmed (\%)} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-9}
+Scenario & Det. & Alarms / windows & FAR \% [95\% CI] & Alarmed / episodes & \% [95\% CI] & Delay & Replay & FDI \\
+\midrule
+S1 PEMS-BAY & D0 & 1\,939 / 183\,230 & 1.06 [0.87, 1.25] & 411 / 8\,444 & 4.9 [4.2, 5.6] & 10 & 22 & 5 \\
+ & A2 & 0 / 183\,230 & 0.00 [0.00, 0.00] & 0 / 8\,444 & 0.0 [0.0, 0.0] & 30 & 30 & 30 \\
+ & A6 & 784 / 183\,230 & 0.43 [0.36, 0.50] & 464 / 8\,444 & 5.5 [4.8, 6.2] & 18 & 40 & 84 \\
+ & D3 & 0 / 183\,230 & 0.00 [0.00, 0.00] & 0 / 8\,444 & 0.0 [0.0, 0.0] & 22 & 40 & 84 \\
+ & A8 & 1\,867 / 183\,230 & 1.02 [0.85, 1.20] & 674 / 8\,444 & 8.0 [7.1, 8.9] & 10 & 28 & 76 \\
+\midrule
+S1 METR-LA & D0 & 1\,516 / 120\,648 & 1.26 [1.04, 1.47] & 313 / 5\,578 & 5.6 [4.8, 6.4] & 8 & 24 & 6 \\
+ & A2 & 0 / 120\,648 & 0.00 [0.00, 0.00] & 0 / 5\,578 & 0.0 [0.0, 0.0] & 31 & 31 & 29 \\
+ & A6 & 615 / 120\,648 & 0.51 [0.38, 0.66] & 235 / 5\,578 & 4.2 [3.6, 4.8] & 12 & 29 & 54 \\
+ & D3 & 0 / 120\,648 & 0.00 [0.00, 0.00] & 0 / 5\,578 & 0.0 [0.0, 0.0] & 22 & 38 & 62 \\
+ & A8 & 1\,460 / 120\,648 & 1.21 [0.86, 1.65] & 281 / 5\,578 & 5.0 [4.3, 5.8] & 5 & 15 & 40 \\
+\midrule
+S9 PEMS-BAY & D0 & 2\,021 / 182\,844 & 1.11 [0.94, 1.29] & 412 / 8\,398 & 4.9 [4.2, 5.6] & 9 & 19 & 5 \\
+ & A2 & 35 / 182\,844 & 0.02 [0.01, 0.03] & 172 / 8\,398 & 2.0 [1.7, 2.4] & 20 & 20 & 20 \\
+ & A6 & 1\,060 / 182\,844 & 0.58 [0.48, 0.69] & 501 / 8\,398 & 6.0 [5.3, 6.7] & 16 & 25 & 77 \\
+ & D3 & 351 / 182\,844 & 0.19 [0.15, 0.23] & 256 / 8\,398 & 3.0 [2.6, 3.5] & 18 & 24 & 77 \\
+ & A8 & 2\,114 / 182\,844 & 1.16 [0.98, 1.33] & 770 / 8\,398 & 9.2 [8.2, 10.1] & 11 & 20 & 73 \\
+\midrule
+S9 METR-LA & D0 & 1\,380 / 119\,713 & 1.15 [0.96, 1.36] & 299 / 5\,523 & 5.4 [4.6, 6.3] & 9 & 23 & 6 \\
+ & A2 & 116 / 119\,713 & 0.10 [0.07, 0.13] & 188 / 5\,523 & 3.4 [2.6, 4.3] & 17 & 19 & 19 \\
+ & A6 & 826 / 119\,713 & 0.69 [0.56, 0.83] & 329 / 5\,523 & 6.0 [5.2, 6.8] & 13 & 24 & 57 \\
+ & D3 & 253 / 119\,713 & 0.21 [0.15, 0.28] & 192 / 5\,523 & 3.5 [2.9, 4.1] & 17 & 25 & 55 \\
+ & A8 & 1\,624 / 119\,713 & 1.36 [1.02, 1.72] & 398 / 5\,523 & 7.2 [6.4, 8.1] & 8 & 17 & 48 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,26 @@
+\begin{table*}[!htbp]
+\centering
+\caption{Sensitivity analysis (S8): one setting changed at a time; mean of 5 seeds; 1\% non-attack FAR target. Cells are PEMS-BAY/METR-LA. rec.: recall.}\label{tab:sens}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Setting & D3 AUC & D3 FDI rec. & A6 AUC & A6 FDI rec. & D0 AUC & D3 delay rec. & D3 benign FAR & A6 benign FAR \\
+\midrule
+Default ($K{=}4$, $W{=}12$, $W_\ell{=}48$, $k{=}0.6$) & .81/.77 & .33/.18 & .78/.72 & .33/.14 & .63/.62 & .04/.03 & 0/0 & .004/.005 \\
+Neighbours $K = 2$ & .82/.77 & .34/.20 & .78/.73 & .33/.19 & .63/.62 & .04/.04 & 0/0 & .005/.010 \\
+Neighbours $K = 8$ & .81/.77 & .33/.18 & .77/.73 & .33/.16 & .63/.62 & .04/.03 & 0/0 & .005/.007 \\
+Window $W = 6$ & .79/.76 & .33/.18 & .75/.71 & .32/.15 & .63/.63 & .03/.03 & 0/0 & .005/.006 \\
+Window $W = 24$ & .83/.78 & .33/.15 & .80/.75 & .34/.13 & .62/.62 & .03/.03 & 0/0 & .003/.004 \\
+Lag window $W_\ell = 24$ & .81/.76 & .34/.20 & .77/.73 & .34/.19 & .63/.62 & .04/.05 & 0/0 & .005/.006 \\
+Lag window $W_\ell = 96$ & .83/.78 & .33/.17 & .78/.73 & .32/.16 & .63/.62 & .03/.03 & .000/.000 & .004/.004 \\
+CUSUM $k = 0.3$ & .81/.77 & .33/.15 & .78/.73 & .33/.14 & .63/.62 & .04/.03 & 0/0 & .005/.006 \\
+CUSUM $k = 1.0$ & .82/.77 & .34/.18 & .78/.73 & .33/.16 & .63/.62 & .04/.03 & 0/0 & .004/.006 \\
+GB learning rate 0.05 & .82/.78 & .34/.18 & .78/.73 & .34/.14 & .63/.62 & .04/.03 & 0/0 & .005/.004 \\
+GB learning rate 0.2 & .81/.76 & .31/.17 & .77/.72 & .32/.15 & .63/.62 & .03/.03 & 0/0 & .004/.006 \\
+GB max leaf nodes 15 & .82/.77 & .32/.16 & .78/.73 & .33/.14 & .63/.62 & .03/.03 & 0/0 & .004/.005 \\
+GB max leaf nodes 63 & .81/.77 & .33/.18 & .77/.72 & .33/.15 & .63/.62 & .03/.03 & 0/0 & .005/.005 \\
+GB class weight balanced & .81/.77 & .34/.16 & .78/.73 & .33/.13 & .63/.62 & .03/.03 & 0/0 & .004/.003 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

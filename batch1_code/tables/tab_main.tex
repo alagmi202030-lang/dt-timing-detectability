@@ -1,0 +1,36 @@
+\begin{table}[!htbp]
+\centering
+\caption{Main scenario S1 at a 1\% false-alarm target set on held-out calibration windows (mean over five seeds; standard deviations and per-seed values in Supplementary Table~S1). FAR: achieved test false-alarm rate. Alarms on benign-lag windows are summed over seeds. Prec.: precision for attack versus non-attack windows.}\label{tab:main}
+\footnotesize\setlength{\tabcolsep}{2.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llccccccccccc}
+\toprule
+Data & Detector & FAR & FAR benign & Alarms / & Recall & Recall & Recall & Prec. & F1 & AUC & pAUC$_{.05}$ & AP \\
+ & & normal & lag & benign windows & delay & replay & FDI & & & & & \\
+\midrule
+PEMS-BAY & D0 residual threshold & .010 & .011 & 1\,939 / 183\,230 & .025 & .082 & .010 & .46 & .072 & .627 & .518 & .255 \\
+ & D1 Isolation Forest & .010 & .010 & 1\,858 / 183\,230 & .023 & .082 & .010 & .46 & .071 & .586 & .518 & .245 \\
+ & AE autoencoder & .011 & .011 & 2\,101 / 183\,230 & .014 & .023 & .009 & .24 & .029 & .572 & .503 & .211 \\
+ & USAD & .011 & .010 & 1\,899 / 183\,230 & .012 & .021 & .010 & .23 & .027 & .548 & .503 & .199 \\
+ & TranAD & .011 & .010 & 1\,767 / 183\,230 & .012 & .023 & .011 & .24 & .029 & .521 & .504 & .193 \\
+ & GDN & .008 & .009 & 1\,596 / 183\,230 & .016 & .042 & .008 & .38 & .042 & .617 & .509 & .247 \\
+ & A1 value only & .010 & .009 & 1\,704 / 183\,230 & .010 & .040 & .043 & .41 & .057 & .657 & .522 & .280 \\
+ & A8 data only & .010 & .010 & 1\,867 / 183\,230 & .014 & .067 & .266 & .72 & .200 & .705 & .570 & .395 \\
+ & XC cross-correlation & .013 & 0 & 0 / 183\,230 & .017 & .053 & .072 & .50 & .087 & .765 & .536 & .366 \\
+ & D3 (A7, all features) & .012 & 0 & 0 / 183\,230 & .036 & .106 & .334 & .78 & .264 & .815 & .599 & .520 \\
+ & D4 fusion & .011 & .007 & 1\,239 / 183\,230 & .027 & .048 & .015 & .39 & .055 & .554 & .513 & .220 \\
+\midrule
+METR-LA & D0 residual threshold & .010 & .013 & 1\,516 / 120\,648 & .020 & .083 & .014 & .45 & .071 & .625 & .525 & .265 \\
+ & D1 Isolation Forest & .013 & .016 & 1\,920 / 120\,648 & .022 & .101 & .016 & .43 & .084 & .576 & .522 & .247 \\
+ & AE autoencoder & .009 & .011 & 1\,322 / 120\,648 & .012 & .018 & .008 & .22 & .024 & .563 & .504 & .205 \\
+ & USAD & .007 & .008 & 904 / 120\,648 & .008 & .012 & .010 & .23 & .020 & .540 & .503 & .197 \\
+ & TranAD & .008 & .009 & 1\,030 / 120\,648 & .009 & .016 & .011 & .23 & .023 & .529 & .504 & .194 \\
+ & GDN & .010 & .009 & 1\,131 / 120\,648 & .011 & .027 & .013 & .27 & .032 & .596 & .506 & .221 \\
+ & A1 value only & .011 & .012 & 1\,449 / 120\,648 & .011 & .058 & .025 & .38 & .057 & .640 & .522 & .277 \\
+ & A8 data only & .012 & .012 & 1\,460 / 120\,648 & .011 & .031 & .094 & .44 & .083 & .669 & .535 & .310 \\
+ & XC cross-correlation & .017 & 0 & 0 / 120\,648 & .027 & .101 & .052 & .47 & .107 & .751 & .536 & .358 \\
+ & D3 (A7, all features) & .014 & 0 & 0 / 120\,648 & .031 & .096 & .177 & .66 & .177 & .772 & .565 & .426 \\
+ & D4 fusion & .016 & .004 & 532 / 120\,648 & .027 & .043 & .015 & .31 & .052 & .542 & .509 & .211 \\
+\bottomrule
+\end{tabular}}
+\end{table}

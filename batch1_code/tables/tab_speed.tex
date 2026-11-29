@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\caption{Speed versus accuracy: window length $W$ and lag window $W_\ell$ (1\% target, five seeds; PEMS-BAY/METR-LA). Episodes: share of FDI episodes with an alarm within 8~h; median: median time to the first alarm of detected FDI episodes (h). The last row is the default configuration.}\label{tab:speed}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llcccccccc}
+\toprule
+ & & \multicolumn{4}{c}{D3 (all features)} & \multicolumn{4}{c}{A8 (data only)} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+$W$ & $W_\ell$ & AUC & FDI recall & Episodes \% & Median (h) & AUC & FDI recall & Episodes \% & Median (h) \\
+\midrule
+30 min & 1 h & .77/.75 & .34/.20 & 88/74 & 2.8/3.3 & .70/.68 & .28/.09 & 82/48 & 3.0/4.0 \\
+30 min & 2 h & .78/.75 & .34/.20 & 87/72 & 2.8/3.3 & .70/.67 & .28/.04 & 80/25 & 3.0/4.2 \\
+60 min & 2 h & .81/.76 & .34/.20 & 85/68 & 2.9/3.6 & .71/.68 & .28/.07 & 79/38 & 3.2/4.2 \\
+60 min & 4 h & .81/.77 & .33/.18 & 85/63 & 3.0/3.8 & .70/.67 & .27/.09 & 76/41 & 3.2/4.1 \\
+\bottomrule
+\end{tabular}}
+\end{table}
