@@ -1,6 +1,6 @@
 # dt-timing-detectability
 
-Code and results for the manuscript "On the Detectability of Timing Attacks in Urban Digital Twins: Distinguishing Benign Latency from Malicious Manipulation" (A. Alajmi, Applied College, Shaqra University).
+Code and results for the manuscript "Benign Latency or Attack? Detecting Timing Manipulation in Urban Digital Twins" (A. Alajmi, Applied College, Shaqra University).
 
 ## Repository layout
 
